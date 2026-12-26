@@ -1,11 +1,12 @@
 # Dog on Loop TV: wallpapers
 
-The live wallpapers of [Dog on Loop TV](https://github.com/dogonloop/dog-on-loop-tv). The TV app fetches them from here, one after another.
+The live wallpapers of [Dog on Loop TV](https://github.com/dogonloop/dog-on-loop-tv). The TV app fetches them from here in packs of twelve, a few packs at the same time: about 25 MB for all of them.
 
 | | |
 |---|---|
-| `*.astc` | The wallpapers, in the format that a TV's graphics chip reads directly |
-| `jpg/` | The same for TVs whose chip can't read that |
+| `packs/` | All wallpapers in a few files, as WebP in Full HD. `list.json` says what is where. This is what TVs download |
+| `*.astc` | The wallpapers in the format that a TV's graphics chip reads directly. It comes later, for the wallpaper that is on the screen |
+| `jpg/` | The large pictures the packs are made from |
 | `thumbs/` | Small pictures for the list |
 | `depth/` | How far away each part is, so figures stand in front of the clock |
 | `walls.txt` | The list: name, title, group, mood, place of the clock, clock behind the figure, highlight, two colours |
@@ -154,5 +155,6 @@ They were made by artists, studios and fans, not by this project, and they are *
 
 1. A 2560 × 1440 picture as `name.astc` (ASTC, 6 × 6 blocks), a 480 × 270 `thumbs/name.jpg` and, for the 3D effect, a grey `depth/name.jpg` (white is near).
 2. One line in `walls.txt`: `name|Title|group|mood|clock l, c or r|clock behind the character 0 or 1|highlight|#colour|#colour`.
+3. The large picture as `jpg/name.jpg`, then `python make-packs.py`. It says at the top how the new pack gets into the list.
 
 Every TV fetches it within a day.
