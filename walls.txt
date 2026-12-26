@@ -1,0 +1,109 @@
+jjk-gojo-throne|Jujutsu Kaisen · Gojo Satoru|anime|mote|l|1|electric|#FFC48C|#8FB2FF
+ghost-of-tsushima|Ghost of Tsushima · The Ghost|games|petal|l|1|ink|#F2DDB0|#D8483C
+naruto-itachi|Naruto · Itachi, Red Moon|anime|ember|l|1|chakra|#FF8370|#FFB45C
+lofi-girl|Lofi Girl · Late Night Study|calm|rain|l|1|neon|#FFB98A|#7BCBA4
+kakegurui-cards|Kakegurui · All In|anime|mote|l|1|cards|#FF7F86|#FFEFE6
+spider-man|Spider-Man · City Lights|games|mote|l|1|web|#FFA065|#5FB0FF
+demon-slayer-giyu|Demon Slayer · Giyu|anime|mote|l|1|wave|#A9BCFF|#5F73F2
+red-dead-redemption-2|Red Dead Redemption 2 · Arthur|games|ember|l|1|ink|#FFC548|#E32A20
+your-name|Your Name · Falling Stars|calm|mote|c|1|magic|#93C4FF|#FF9CC0
+naruto-nine-tails|Naruto · Nine Tails|anime|ember|l|0|chakra|#FFB84A|#FF5A1E
+hollow-knight|Hollow Knight · Greenpath|games|mote|l|1|magic|#83EFC0|#3FA0A8
+aot-eren|Attack on Titan · Eren|anime|ember|r|0|electric|#FFA0A2|#D8405A
+rain-umbrella|Rain on Neon Street|calm|rain|l|1|neon|#FFAC5E|#39B7A6
+solo-leveling|Solo Leveling · Sung Jinwoo|anime|mote|l|0|flame|#93B9FF|#5468FF
+black-myth-wukong|Black Myth: Wukong · Against Heaven|games|mote|c|1|ink|#FFBE86|#D9573A
+bleach-ichigo|Bleach · Ichigo|anime|ember|l|1|ink|#BFE9EA|#FF6B3D
+gta-vi|GTA VI · Jason and Lucia|games|mote|l|1|neon|#FFA0CB|#FFB066
+kakegurui-kirari|Kakegurui · Kirari|anime|mote|l|1|cards|#FF7F86|#FFEFE6
+camp-night|Camp Under the Milky Way|calm|mote|c|1|soft|#F3B0BB|#9A84E0
+one-piece-gear-5|One Piece · Gear 5|anime|mote|l|0|electric|#A7C4FF|#B47CFF
+doom-eternal|DOOM Eternal · The Slayer|games|ember|l|1|flame|#FFAE57|#FF4422
+jjk-sukuna|Jujutsu Kaisen · Sukuna|anime|ember|l|0|electric|#FF8A74|#FF3B2E
+elden-ring|Elden Ring · Malenia|games|ember|r|1|magic|#FAC77C|#E2392F
+calcifer|Howl's Moving Castle · Calcifer|calm|ember|l|0|flame|#FFA071|#FF3D79
+demon-slayer-hashira|Demon Slayer · The Hashira|anime|mote|c|1|wave|#78E0D4|#2E93C8
+cyberpunk-2077|Cyberpunk 2077 · Dragon Ride|games|rain|l|1|glitch|#62E6EC|#FF3F62
+chainsaw-man|Chainsaw Man|anime|rain|l|0|tech|#FF9A6E|#7F8CD8
+cats-and-city|Two Cats, One City|calm|rain|l|1|neon|#9DC4FF|#FF86CF
+naruto-madara|Naruto · Madara Uchiha|anime|rain|r|1|flame|#C3C6F2|#7A6BFF
+sekiro|Sekiro · Burning Temple|games|ember|c|1|ink|#FFBA7C|#E0492A
+kakegurui-eye|Kakegurui · The Gamble|anime|mote|l|0|cards|#FF7F86|#FFEFE6
+miles-morales|Miles Morales · Leap of Faith|games|mote|l|1|web|#8FD2FF|#FF5560
+tokyo-ghoul|Tokyo Ghoul · Kaneki|anime|snow|c|1|chakra|#FF8C92|#9FC3CF
+lake-cabin|Cabin by the Lake|calm|snow|l|0|frost|#9CCBFF|#FFC58A
+jjk-gojo|Jujutsu Kaisen · Six Eyes|anime|mote|l|0|electric|#8FC2FF|#B59BFF
+the-last-of-us|The Last of Us|games|mote|l|1|soft|#EBC999|#7FA35A
+aot-mikasa|Attack on Titan · Mikasa|anime|mote|l|1|electric|#FFC58F|#FF5F45
+dark-souls-iii|Dark Souls III · Soul of Cinder|games|ember|l|0|flame|#FFD05C|#E8641E
+frieren|Frieren · Journey's Evening|calm|mote|c|1|magic|#F4AEDB|#9F8CFF
+naruto-kurama-mode|Naruto · Kurama Mode|anime|ember|l|0|chakra|#FFB84A|#FF5A1E
+kakegurui-neon|Kakegurui · Neon|anime|mote|c|0|cards|#5FE3DF|#FF3E3E
+god-of-war|God of War · Kratos|games|snow|l|1|frost|#CFE3EC|#D8483F
+one-piece-zoro|One Piece · Zoro|anime|mote|l|0|chakra|#8CEB8C|#35C46B
+moon-meadow|Moonlit Drive|calm|mote|l|1|soft|#9FD4F0|#E0558C
+solo-leveling-igris|Solo Leveling · Igris|anime|ember|l|1|flame|#FF8484|#C4152E
+gta-v|GTA V · Los Santos Sunset|games|mote|l|0|neon|#FF9C94|#FFCF6B
+jjk-gojo-earth|Jujutsu Kaisen · Above the World|anime|mote|l|1|electric|#8FC2FF|#B59BFF
+call-of-duty-ghost|Call of Duty · Ghost|games|ember|l|1|tech|#F6C685|#C8622C
+vinland-saga|Vinland Saga · Thorfinn|anime|mote|r|1|wave|#FFD79A|#3F9DB4
+purple-rain|Purple Rain|calm|rain|l|1|neon|#CDA6FF|#7C62FF
+naruto-kakashi|Naruto · Kakashi|anime|mote|l|0|electric|#FF93A6|#8CF0FF
+the-witcher-3|The Witcher 3 · Golden Road|games|mote|l|1|magic|#FFC85C|#F08A3C
+berserk|Berserk · Guts at Rest|anime|mote|r|1|ink|#8FE3EE|#3C9BB3
+totoro|My Neighbour Totoro|calm|mote|l|1|soft|#9CC6F7|#7FD79A
+demon-slayer-rengoku|Demon Slayer · Rengoku|anime|ember|l|0|flame|#FFC04A|#FF5522
+assassins-creed-shadows|Assassin's Creed Shadows · Yasuke|games|ember|l|1|ink|#FF8A78|#F0E2D2
+kakegurui-yumeko|Kakegurui · Yumeko|anime|petal|r|0|cards|#FF7F86|#FFEFE6
+glowing-waves|Glowing Waves|calm|mote|r|1|wave|#74CBFF|#3A7BFF
+aot-colossal-titan|Attack on Titan · Colossal Titan|anime|ember|l|1|flame|#FF9D70|#D9381E
+ghost-of-yotei|Ghost of Yotei · The Mask|games|ember|l|1|ink|#FF9A62|#E23B2A
+edgerunners-moon|Edgerunners · On the Moon|anime|mote|l|1|neon|#F1EE6C|#57D8EA
+silksong|Hollow Knight: Silksong|games|ember|l|1|web|#FFA784|#FF4F45
+jjk-sukuna-dark|Jujutsu Kaisen · King of Curses|anime|ember|l|1|electric|#FF8A74|#FF3B2E
+lofi-studio|The Quiet Studio|calm|mote|l|0|soft|#EFE3A4|#A9C766
+dragon-ball-goku|Dragon Ball · Ultra Instinct|anime|mote|l|1|flame|#D5E4F7|#8FA8FF
+bloodborne|Bloodborne · Moon Presence|games|mote|l|1|ink|#FFB08C|#E0532F
+naruto-akatsuki|Naruto · Akatsuki|anime|ember|l|0|chakra|#FF8370|#FFB45C
+cloud-train|Cloud Train|calm|mote|l|1|soft|#FFC78C|#4FB6C8
+evangelion|Evangelion · Unit-01|anime|ember|l|0|tech|#FFC08A|#A988FF
+ghost-of-tsushima-field|Ghost of Tsushima · Red Field|games|petal|r|1|ink|#FF9F92|#FFD9B8
+kakegurui-mary|Kakegurui · Mary|anime|mote|l|1|cards|#FF7F86|#FFEFE6
+window-fireworks|Fireworks From My Window|calm|snow|c|1|magic|#B9B4FF|#FF8FD0
+demon-slayer-tanjiro|Demon Slayer · Tanjiro|anime|mote|l|0|wave|#78E0D4|#2E93C8
+batman|Batman · Gotham Night|games|rain|l|1|soft|#F4DC8C|#8FA6BC
+moonwalk|Moonwalk|calm|mote|r|1|soft|#A8C4FF|#7FE0EE
+jjk-gojo-glasses|Jujutsu Kaisen · Gojo, Glasses|anime|mote|l|0|electric|#8FC2FF|#B59BFF
+nier-automata|NieR: Automata · 2B|games|mote|l|1|tech|#EADFC4|#E0584A
+cowboy-bebop|Cowboy Bebop · Spike|anime|ember|r|1|neon|#FFB573|#8E7BE8
+naruto-fathers|Naruto · Three Generations|anime|snow|r|1|chakra|#FFB464|#6FA8FF
+deku-study|My Hero Academia · Rainy Study|calm|rain|l|1|electric|#93EDA6|#FFC27A
+potter-hogwarts-legacy|Harry Potter · Hogwarts Legacy|potter|mote|r|1|magic|#F7D488|#E0673A
+potter-patronus|Harry Potter · Expecto Patronum|potter|mote|r|1|magic|#9FE9FF|#8C8CFF
+potter-battle|Harry Potter · Battle of Hogwarts|potter|ember|c|1|magic|#F7D488|#E0673A
+potter-fawkes|Harry Potter · Fawkes|potter|ember|l|1|flame|#FFA765|#FF4424
+potter-great-hall|Harry Potter · The Great Hall|potter|mote|c|0|magic|#F7D488|#E0673A
+potter-dementors|Harry Potter · Dementors|potter|rain|c|1|frost|#B4DCD6|#6C98A8
+potter-express|Harry Potter · Hogwarts Express|potter|mote|l|1|soft|#F0D695|#D8503F
+potter-snape|Harry Potter · Severus Snape|potter|mote|l|1|ink|#C3CDEE|#6FBF98
+potter-harry|Harry Potter · Broom Flight|potter|mote|r|1|magic|#9CCBF5|#F2C14E
+potter-owl-post|Harry Potter · Owl Post|potter|snow|r|1|frost|#A8E6E2|#FFB3A6
+potter-hogsmeade|Harry Potter · Hogsmeade at Night|potter|snow|r|0|frost|#FFCF94|#8DB8E8
+potter-christmas|Harry Potter · Christmas in Hogsmeade|potter|snow|r|0|frost|#F3DCA4|#7FBF8A
+potter-lumos|Harry Potter · Lumos|potter|mote|r|1|magic|#A6D3EE|#FFE3B5
+marvel-iron-man|Marvel · Iron Man|marvel|ember|l|1|tech|#FFC766|#FF4B3A
+marvel-avengers|Marvel · Avengers|marvel|ember|c|1|electric|#FF91A0|#FFB36E
+marvel-spider-verse|Marvel · Spider-Verse|marvel|mote|l|1|web|#FFBE9E|#B7A3FF
+marvel-doctor-strange|Marvel · Doctor Strange|marvel|ember|l|1|magic|#FFBE5C|#FF6A2B
+marvel-loki|Marvel · Loki|marvel|mote|r|1|flame|#86EBB0|#4CC9E4
+marvel-thor|Marvel · Thor|marvel|ember|l|1|electric|#CFC4FF|#FF5C9E
+marvel-black-panther|Marvel · Black Panther|marvel|mote|c|1|tech|#86C2FF|#A57BFF
+marvel-star-lord|Marvel · Star-Lord|marvel|mote|l|1|neon|#FF9BE4|#3CC7D8
+marvel-moon-knight|Marvel · Moon Knight|marvel|rain|l|1|soft|#DDE8EF|#8FB0C4
+marvel-scarlet-witch|Marvel · Scarlet Witch|marvel|ember|l|1|chakra|#FF90B0|#FF2E62
+marvel-venom|Marvel · Venom|marvel|ember|r|1|ink|#FFBE8C|#7F9CCB
+marvel-doom|Marvel · Doctor Doom|marvel|mote|r|1|tech|#B3DCC0|#E2B75E
+marvel-thanos|Marvel · Thanos|marvel|ember|l|1|magic|#FFB27E|#9A5CFF
+marvel-deadpool|Marvel · Deadpool|marvel|ember|l|1|glitch|#FF8A84|#A9BBDD
+marvel-captain-america|Marvel · Captain America|marvel|mote|r|1|neon|#96C3FF|#FF5A52
+marvel-hulk|Marvel · Hulk|marvel|mote|r|1|electric|#B4E08A|#5FA845
