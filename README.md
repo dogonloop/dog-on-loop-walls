@@ -9,6 +9,7 @@ The live wallpapers of [Dog on Loop TV](https://github.com/dogonloop/dog-on-loop
 | `jpg/` | The large pictures the packs are made from |
 | `thumbs/` | Small pictures for the list |
 | `depth/` | How far away each part is, so figures stand in front of the clock |
+| `moving/` | The first picture of each wallpaper that moves. The films are in the [release](https://github.com/dogonloop/dog-on-loop-walls/releases/tag/moving), because they are large |
 | `walls.txt` | The list: name, title, group, mood, place of the clock, clock behind the figure, highlight, two colours |
 
 ## Whose pictures these are
@@ -16,6 +17,31 @@ The live wallpapers of [Dog on Loop TV](https://github.com/dogonloop/dog-on-loop
 They were made by artists, studios and fans, not by this project, and they are **not** under the license of the app. The characters and worlds belong to their owners. Most were found on [Wallhaven](https://wallhaven.cc); the name behind each one is the person who shared it there, who isn't always the artist.
 
 **Did you make one of these?** Open an issue here: your name and a link to your page go in the same day, or the picture comes out, whichever you prefer.
+
+### Moving
+
+These are free for everybody: films of the US government, in the public domain. Cut into circles without a visible seam by `make-moving.py` in the app's project. Neither NASA nor the National Park Service has anything to do with this app.
+
+| Wallpaper | Film |
+|---|---|
+| Earth · The Nile at Night | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · City Lights | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · Aurora | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · By Moonlight | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · Sun over the Edge | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · Sea of Clouds | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · Coast and Desert | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| Earth · Through the Window | [Earth in 4K, Space Station Expedition 67-68](https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition), NASA Johnson Space Center |
+| The Sun · Alive | [SDO: Year 6](https://images.nasa.gov/details/GSFC_20160212_SDO_m12144_Year6), NASA Goddard, Solar Dynamics Observatory |
+| Yosemite · Rainbow in the Mist | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · The Upper Fall | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · Vernal Fall | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · Falls in Spring | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · The Quiet River | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · The Valley | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · Mountain Lake | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · Autumn Stream | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
+| Yosemite · White Water | [Yosemite National Park B-Roll](https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm), National Park Service |
 
 ### Anime
 
